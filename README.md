@@ -1,0 +1,2 @@
+# Snipingwithzo
+Sniper bot
